@@ -13,6 +13,7 @@ Right now I'm focused on data engineering, machine learning for industrial data,
 **Languages:** Portuguese, English, Spanish
 
 [LinkedIn](https://www.linkedin.com/in/nicollassquillante)
+[Website](https://academiadamanufatura.com.br/)
 
 ---
 
