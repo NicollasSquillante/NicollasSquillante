@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi, I'm Nicollas 👋
 
-<!--
-**NicollasSquillante/NicollasSquillante** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical engineer from Brazil working where industry meets data and AI.
 
-Here are some ideas to get you started:
+I spent two and a half years at WEG on the commercial side of electric motors and gearboxes, working with industrial customers across 7 countries in South America. Along the way I started building with data and AI: dashboards, pipelines and my own AI products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Right now I'm focused on data engineering on Databricks, machine learning for industrial data, and physical AI: sensors, machines and the data they generate.
+
+**Projects**
+- [Spare parts for grounded aircraft](https://github.com/NicollasSquillante/aog-spare-parts-lakehouse): medallion pipeline on Databricks with synthetic data, an AI/BI dashboard and a Genie agent tested against my own SQL.
+- [Climbr](https://github.com/NicollasSquillante/climbr-showcase): an AI coaching app for League of Legends players, built with the Claude API, Next.js and PostgreSQL. Live at [getclimbr.lol](https://getclimbr.lol).
+
+**Languages:** Portuguese, English, Spanish
+
+[LinkedIn](https://www.linkedin.com/in/nicollassquillante)
+
+---
+
+## Olá, sou o Nicollas
+
+Engenheiro mecânico trabalhando onde a indústria encontra dados e IA. Passei dois anos e meio na área comercial de motores e redutores da WEG, atendendo clientes industriais em 7 países da América do Sul. Hoje estou focado em engenharia de dados com Databricks, machine learning para dados industriais e IA física.
